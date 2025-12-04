@@ -1,0 +1,86 @@
+:root {
+  --primary-blue: #1a56a7;
+  --primary-blue-light: #1a56a7;
+  --primary-blue-dark: #1a56a7;
+}
+
+.card-modern {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.card-header-modern {
+  background-color: var(--primary-blue);
+  color: white;
+  padding: 1.25rem 1.5rem;
+  border-bottom: none;
+}
+
+.table-modern {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.table-modern thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #e9ecef;
+  padding: 12px 15px;
+  font-weight: 600;
+  color: var(--primary-blue);
+}
+
+.table-modern tbody td {
+  padding: 12px 15px;
+  vertical-align: middle;
+  border-top: 1px solid #e9ecef;
+}
+
+.table-modern tbody tr:hover {
+  background-color: rgba(26, 86, 167, 0.05);
+}
+
+.btn-modern {
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-modern:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary-modern {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+}
+
+.btn-primary-modern:hover {
+  background-color: var(--primary-blue-dark);
+  border-color: var(--primary-blue-dark);
+}
+
+.form-control-modern {
+  border-radius: 6px;
+  padding: 10px 15px;
+  border: 1px solid #dee2e6;
+}
+
+.form-control-modern:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 0.25rem rgba(26, 86, 167, 0.25);
+}
+
+.modal-header-modern {
+  background-color: var(--primary-blue);
+  color: white;
+}
+
+.alert-modern {
+  border-radius: 8px;
+  padding: 15px;
+}

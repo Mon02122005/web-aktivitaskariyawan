@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Hilangkan ekstensi .php
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}\.php -f
+    RewriteRule ^(.*)$ $1.php [L]
+    
+    # Redirect dari struktur.php ke struktur (tanpa ekstensi)
+    RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(.*?/)?(?:index)?(.*?)\.php[\s?] [NC]
+    RewriteRule ^ /%1%2 [R=301,L,NE]
+</IfModule>

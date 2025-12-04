@@ -1,0 +1,74 @@
+:root {
+  --primary-blue: #1a56a7;
+  --primary-blue-light: #2a6bc5;
+  --primary-blue-dark: #13478f;
+}
+
+.card-dashboard {
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.card-dashboard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.card-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.bg-primary-custom {
+  background-color: var(--primary-blue) !important;
+}
+
+.bg-gradient-primary {
+  background: linear-gradient(
+    135deg,
+    var(--primary-blue),
+    var(--primary-blue-light)
+  ) !important;
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #28a745, #5cb85c) !important;
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #ffc107, #f0ad4e) !important;
+}
+
+.bg-gradient-danger {
+  background: linear-gradient(135deg, #dc3545, #d9534f) !important;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(26, 86, 167, 0.05);
+}
+
+.badge-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.card-header-custom {
+  background-color: white;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  padding: 1.25rem 1.5rem;
+}
+
+.chart-container {
+  position: relative;
+  height: 250px;
+}
